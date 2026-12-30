@@ -1,0 +1,24 @@
+# 修改本文件后直接运行 python config_tool.py，使用项目固定密钥生成 config.toml。
+[login]
+username = "自定义用户名"
+password = "自定义密码"
+
+[oss]
+endpoint = "https://oss-cn-beijing.aliyuncs.com"
+bucket = "自己的仓库桶"
+access_key_id = "阿里云oss 密钥id"
+access_key_secret = "阿里云oss 密钥"
+# 使用临时凭证时填写，否则留空。
+security_token = ""
+# private 生成有有效期的签名链接；public 生成公共访问链接。
+link_mode = "public"
+link_expire_seconds = 3600
+# public 模式可选的 CDN / 自定义域名，例如 https://files.example.com
+public_base_url = "自定义域名"
+
+[upload]
+# 普通文件名和网页包目录名共用此规则。random 使用小写字母和数字，uuid 使用原命名方式。
+name_mode = "random"
+name_length = 12
+# OSS 文件夹即对象前缀，无须预先创建。
+folders = ["interactive_game"]
